@@ -239,4 +239,4 @@ This specification was authored solely by Craig Ellrod, drawing on thirty years 
 
 ---
 
-*This document may be freely shared, referenced, and built upon with attribution. Certification rights are retained by Craig Ellrod.*
+*This document may be freely shared, referenced, and built upon with attribution. Certification rights are retained by Craig Thomas Ellrod.*
