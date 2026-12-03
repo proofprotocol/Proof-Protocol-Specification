@@ -7,7 +7,7 @@
 **Version:** 1.0 - Public Specification
 **Issued by:** Craig Thomas Ellrod.
 **Author:** Craig Ellrod, Founder & CEO
-**License:** Proof Protocol License 1.0; text Apache License 2.0 under Part A. See LICENSE.md.
+**License:** Proof Protocol License 1.1; text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. See LICENSE.md.
 **Document ID:** PP-SPEC-001
 **Status:** Published
 **Maintained by:** Craig Thomas Ellrod
@@ -214,7 +214,7 @@ Craig Ellrod has been proving system and device behavior under defined test cond
 
 ## Section 13 - Certification
 
-This specification is Licensed under the Proof Protocol License 1.0 (see LICENSE.md); text Apache License 2.0 under Part A. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+This specification is Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 
 Certification of a domain protocol's conformance to this specification - including the right to carry the ProofStamp™ mark - is retained by Craig Thomas Ellrod. The protocol is open. The stamp is not.
 
