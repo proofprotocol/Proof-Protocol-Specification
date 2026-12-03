@@ -10,7 +10,7 @@
 **License:** Proof Protocol License 1.0; text Apache License 2.0 under Part A. See LICENSE.md.
 **Document ID:** PP-SPEC-001
 **Status:** Published
-**Maintained by:** Proof Economy™ Standards Alliance (PESA)
+**Maintained by:** Craig Thomas Ellrod
 **Specification URI:** proofprotocol.io
 
 > Proof Protocol™ is not a blockchain. No token. No wallet. No chain. No gas fees. Proof is anchored to the NIST Randomness Beacon. The stamp is earned, not minted.
