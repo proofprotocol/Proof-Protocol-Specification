@@ -7,3 +7,7 @@ LICENSE.md, ETHICS.md, NOTICE.md and CONTRIBUTING.md licensing sections were dra
 ## 2026-12-07: License
 
 The license references in this repository were edited with AI assistance (Claude, Anthropic) at the direction of Craig Thomas Ellrod, who reviewed them. LICENSE.md is the unmodified CC BY 4.0 legal code.
+
+## 2026-12-07: Event name
+
+The wording of the 2022 to 2023 lineage line was edited with AI assistance (Claude, Anthropic) at the direction of Craig Thomas Ellrod, who reviewed it.

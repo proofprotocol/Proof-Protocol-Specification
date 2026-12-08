@@ -207,7 +207,7 @@ Craig Ellrod has been proving system and device behavior under defined test cond
 
 - **2004:** SUT/DUT test methodology developed (documented in *Technical Marketing*, 2008).
 - **2004–2025:** Twenty-plus years of adversarial validation practice across Cisco, Armor Defense, JupiterOne, and Cequence Security.
-- **2022 to 2023:** Control-present versus control-absent testing committed on 18 January 2022 (surfd4wg/kali, now public), and live red-team evaluations of vendor products replacing scripted demos at the World Hacker Games (2023). Dated evidence: https://github.com/proofprotocol/PROOF-OF-EFFICACY-LINEAGE-PUBLIC
+- **2022 to 2023:** Control-present versus control-absent testing committed on 18 January 2022 (surfd4wg/kali, now public), and live red-team evaluations of vendor products replacing scripted demos at live public events (2023). Dated evidence: https://github.com/proofprotocol/PROOF-OF-EFFICACY-LINEAGE-PUBLIC
 - **18 and 25 September 2025:** Craig Ellrod first publishes the CAE category (18 September) and the Proof Economy™ category (25 September), both captured by the Internet Archive on 6 October 2025.
 - **March 24, 2026:** Gartner releases the Adversarial Exposure Validation (AEV) category - approximately six months after CAE and the Proof Economy™ were first published.
 - **2026:** DKP published as the reference domain implementation of this specification (see DKP-SPEC-001).
